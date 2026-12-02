@@ -87,7 +87,7 @@ chisel-coverage [flags] <package>...
                                (default: host)
       --slice=<s>[,<s>...]     only these slices, bare or <package>_<slice>
                                (default: all)
-      --ignore=<glob>[,...]    leave matching paths out of the uncovered set
+  -I, --ignore=<glob>[,...]    leave matching paths out of the uncovered set
                                (chisel glob syntax)
       --no-group               one block per architecture with its real paths,
                                instead of folding architectures with the same
