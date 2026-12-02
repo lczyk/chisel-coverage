@@ -136,7 +136,7 @@ type flags struct {
 	Release       string   `long:"release" value-name:"<dir|name>" default:"." description:"chisel-releases checkout, or a release name like ubuntu-24.04 fetched by chisel into its cache"`
 	Arches        []string `long:"arch" value-name:"<a>[,<a>...]" description:"architectures to check; \"all\" for every one (default: host)"`
 	Slices        []string `long:"slice" value-name:"<s>[,<s>...]" description:"only these slices, bare or <package>_<slice> (default: all)"`
-	Ignores       []string `long:"ignore" value-name:"<glob>[,...]" description:"leave matching paths out of the uncovered set (chisel glob syntax)"`
+	Ignores       []string `short:"I" long:"ignore" value-name:"<glob>[,...]" description:"leave matching paths out of the uncovered set (chisel glob syntax)"`
 	NoGroup       bool     `long:"no-group" description:"one block per architecture with its real paths, instead of folding architectures with the same result"`
 	Tree          bool     `short:"T" long:"tree" description:"draw each block's uncovered paths as a tree"`
 	JSON          bool     `long:"json" description:"machine-readable output, one entry per architecture"`

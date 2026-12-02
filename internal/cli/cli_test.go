@@ -40,6 +40,10 @@ func TestParseArgs(t *testing.T) {
 	assert.NoError(t, err)
 	assert.Equal(t, f.Jobs, -1)
 
+	f, _, err = parseArgs([]string{"-I", "/usr/share/doc/**", "-I/etc/**,/var/**", "bash"}, io.Discard)
+	assert.NoError(t, err)
+	assert.EqualArrays(t, f.Ignores, []string{"/usr/share/doc/**", "/etc/**", "/var/**"})
+
 	f, _, err = parseArgs([]string{"bash"}, io.Discard)
 	assert.NoError(t, err)
 	assert.Equal(t, f.Release, ".")
